@@ -1,0 +1,1 @@
+Java NIO Files API reads and writes text documents efficiently at startup and shutdown.

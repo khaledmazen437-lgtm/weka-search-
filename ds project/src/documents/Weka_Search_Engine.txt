@@ -1,0 +1,1 @@
+Weka uses an inverted index for O(1) keyword lookup and a min-heap for top-5 ranking.

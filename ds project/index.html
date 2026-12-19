@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weka — Intelligent Search Engine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-page: #ffffff;
+            --bg-subtle: #f8fafc;
+            --border-light: #e2e8f0;
+            --border-hover: #cbd5e1;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #94a3b8;
+            --accent: #2563eb;
+            --accent-soft: #eff6ff;
+            --emerald: #059669;
+            --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+            --shadow-md: 0 4px 20px -2px rgba(15, 23, 42, 0.06), 0 2px 6px -1px rgba(15, 23, 42, 0.03);
+            --shadow-lg: 0 20px 40px -12px rgba(15, 23, 42, 0.12);
+        }
+
+        * { box-sizing: border-box; font-family: 'Plus Jakarta Sans', sans-serif; }
+        
+        body {
+            margin: 0;
+            background-color: #ffffff;
+            color: var(--text-primary);
+            min-height: 100vh;
+        }
+
+        /* Top Glass Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 40px;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 800;
+            font-size: 19px;
+            letter-spacing: -0.5px;
+            color: var(--text-primary);
+            cursor: pointer;
+            user-select: none;
+            transition: opacity 0.2s;
+        }
+        .brand:hover { opacity: 0.75; }
+        .brand-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--accent);
+            box-shadow: 0 0 0 4px var(--accent-soft);
+        }
+        .nav-right { display: flex; align-items: center; gap: 12px; }
+        .web-toggle-label {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            cursor: pointer;
+            background: var(--bg-subtle);
+            padding: 7px 12px;
+            border-radius: 10px;
+            border: 1px solid var(--border-light);
+            user-select: none;
+        }
+        .btn-index {
+            background: var(--text-primary);
+            color: #fff;
+            border: none;
+            padding: 9px 16px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            box-shadow: var(--shadow-sm);
+        }
+        .btn-index:hover {
+            background: #1e293b;
+            transform: translateY(-1px);
+        }
+
+        /* Main Layout */
+        .container {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 40px 24px;
+            display: grid;
+            grid-template-columns: 1fr 330px;
+            gap: 36px;
+            align-items: start;
+        }
+        .container.centered {
+            grid-template-columns: 1fr;
+            max-width: 720px;
+            margin-top: 9vh;
+        }
+        .container.centered .inspector-card { display: none; }
+
+        /* Hero Typography */
+        .hero { text-align: center; margin-bottom: 32px; }
+        .container:not(.centered) .hero { text-align: left; margin-bottom: 20px; }
+        
+        .title-logo {
+            font-size: 62px;
+            font-weight: 800;
+            letter-spacing: -2.5px;
+            margin: 0;
+            color: var(--text-primary);
+            line-height: 1;
+            cursor: pointer;
+            display: inline-block;
+            user-select: none;
+            transition: opacity 0.2s;
+        }
+        .title-logo:hover { opacity: 0.8; }
+        .title-logo span { color: var(--accent); }
+        .container:not(.centered) .title-logo { font-size: 30px; letter-spacing: -1px; }
+        
+        .tagline {
+            color: var(--text-secondary);
+            font-size: 15px;
+            margin-top: 10px;
+            font-weight: 400;
+        }
+
+        /* Floating Search Box */
+        .search-bar {
+            display: flex;
+            align-items: center;
+            background: #ffffff;
+            border: 1.5px solid var(--border-light);
+            border-radius: 16px;
+            padding: 8px 10px 8px 18px;
+            box-shadow: var(--shadow-lg);
+            transition: all 0.25s ease;
+        }
+        .search-bar:focus-within {
+            border-color: var(--accent);
+            box-shadow: 0 20px 40px -12px rgba(37, 99, 235, 0.16), 0 0 0 4px var(--accent-soft);
+        }
+        .search-icon { color: var(--text-muted); margin-right: 12px; flex-shrink: 0; }
+        .search-bar input {
+            flex: 1;
+            border: none;
+            outline: none;
+            font-size: 16px;
+            color: var(--text-primary);
+            background: transparent;
+        }
+        .kbd-hint {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            color: var(--text-muted);
+            background: var(--bg-subtle);
+            border: 1px solid var(--border-light);
+            padding: 3px 7px;
+            border-radius: 6px;
+            margin-right: 10px;
+        }
+        .btn-go {
+            background: var(--accent);
+            color: #fff;
+            border: none;
+            padding: 11px 22px;
+            border-radius: 11px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .btn-go:hover { background: #1d4ed8; }
+
+        /* Controls & Suggestion Chips */
+        .sub-controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 16px;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .nav-group { display: flex; gap: 8px; }
+        .btn-step {
+            background: #fff;
+            border: 1px solid var(--border-light);
+            color: var(--text-primary);
+            padding: 7px 14px;
+            border-radius: 9px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: var(--shadow-sm);
+            transition: all 0.15s;
+        }
+        .btn-step:hover:not(:disabled) {
+            border-color: var(--border-hover);
+            background: var(--bg-subtle);
+        }
+        .btn-step:disabled { opacity: 0.4; cursor: not-allowed; box-shadow: none; }
+
+        .chips-group { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+        .chip {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            background: #fff;
+            border: 1px solid var(--border-light);
+            color: var(--text-secondary);
+            padding: 5px 11px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+        .chip:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            background: var(--accent-soft);
+        }
+
+        /* Results Section */
+        #results-area { margin-top: 28px; }
+        .results-header {
+            display: flex;
+            justify-content: space-between;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-bottom: 14px;
+            padding: 0 4px;
+        }
+        .result-card {
+            background: #ffffff;
+            border: 1px solid var(--border-light);
+            border-radius: 14px;
+            padding: 20px 22px;
+            margin-bottom: 14px;
+            box-shadow: var(--shadow-md);
+            transition: all 0.2s ease;
+            animation: slideUp 0.3s ease;
+        }
+        .result-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .card-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .rank-tag {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            background: var(--bg-subtle);
+            border: 1px solid var(--border-light);
+            padding: 3px 9px;
+            border-radius: 6px;
+        }
+        .score-tag {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--accent);
+            background: var(--accent-soft);
+            padding: 3px 10px;
+            border-radius: 999px;
+        }
+        .doc-url {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            color: var(--emerald);
+            margin-bottom: 6px;
+            word-break: break-all;
+        }
+        .doc-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin: 0 0 6px 0;
+        }
+        .doc-title a {
+            text-decoration: none;
+            color: #1d4ed8;
+        }
+        .doc-title a:hover {
+            text-decoration: underline;
+        }
+        .doc-snippet {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            margin: 0;
+        }
+        mark {
+            background: #fef08a;
+            color: #854d0e;
+            padding: 1px 4px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        /* Bento Right Panel: Live Stack Inspector */
+        .inspector-card {
+            background: #ffffff;
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 20px;
+            box-shadow: var(--shadow-md);
+            position: sticky;
+            top: 80px;
+        }
+        .inspector-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-light);
+            padding-bottom: 12px;
+            margin-bottom: 16px;
+        }
+        .inspector-header h4 {
+            margin: 0;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--text-primary);
+        }
+        .ds-badge {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border-light);
+            padding: 2px 8px;
+            border-radius: 6px;
+            color: var(--text-secondary);
+        }
+        .stack-section { margin-bottom: 16px; }
+        .stack-head {
+            display: flex;
+            justify-content: space-between;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--text-secondary);
+            margin-bottom: 6px;
+        }
+        .stack-well {
+            background: var(--bg-subtle);
+            border: 1px dashed var(--border-hover);
+            border-radius: 10px;
+            padding: 8px;
+            min-height: 40px;
+            display: flex;
+            flex-direction: column-reverse;
+            gap: 6px;
+        }
+        .stack-node {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            background: #ffffff;
+            border: 1px solid var(--border-light);
+            border-left: 3px solid var(--accent);
+            padding: 6px 10px;
+            border-radius: 7px;
+            color: var(--text-primary);
+            box-shadow: var(--shadow-sm);
+        }
+        .stack-empty {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            color: var(--text-muted);
+            text-align: center;
+            padding: 4px;
+        }
+
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.45);
+            backdrop-filter: blur(4px);
+            justify-content: center;
+            align-items: center;
+            z-index: 200;
+        }
+        .modal-box {
+            background: #ffffff;
+            border: 1px solid var(--border-light);
+            border-radius: 16px;
+            padding: 26px;
+            width: 90%;
+            max-width: 460px;
+            box-shadow: var(--shadow-lg);
+        }
+        .modal-box h3 { margin: 0 0 14px 0; font-size: 18px; }
+        .modal-box input, .modal-box textarea {
+            width: 100%;
+            border: 1.5px solid var(--border-light);
+            border-radius: 10px;
+            padding: 11px 14px;
+            font-size: 14px;
+            margin-bottom: 14px;
+            outline: none;
+        }
+        .modal-box input:focus, .modal-box textarea:focus { border-color: var(--accent); }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="brand" onclick="goHome()" title="Back to Home"><div class="brand-dot"></div> Weka</div>
+    <div class="nav-right">
+        <label class="web-toggle-label">
+            <input type="checkbox" id="webToggle" checked style="accent-color:#2563eb; width:15px; height:15px;">
+            Live Web API
+        </label>
+        <button class="btn-index" onclick="openModal()">+ Add Document</button>
+    </div>
+</nav>
+
+<div class="container centered" id="mainContainer">
+    <!-- Left Column: Search & Results -->
+    <div>
+        <div class="hero">
+            <h1 class="title-logo" onclick="goHome()" title="Back to Home">Weka<span>.</span></h1>
+            <p class="tagline">Fast inverted-index document retrieval with Min-Heap Top-5 ranking</p>
+        </div>
+
+        <div class="search-bar">
+            <svg class="search-icon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="searchInput" placeholder="Search anything (Arabic or English)..." onkeydown="if(event.key==='Enter') doSearch()">
+            <span class="kbd-hint">/</span>
+            <button class="btn-go" onclick="doSearch()">Search</button>
+        </div>
+
+        <div class="sub-controls">
+            <div class="nav-group">
+                <button class="btn-step" id="backBtn" onclick="doBack()" disabled>← Back (Undo)</button>
+                <button class="btn-step" id="forwardBtn" onclick="doForward()" disabled>Forward →</button>
+            </div>
+            <div class="chips-group">
+                <span style="font-size:12px; color:var(--text-muted);">Try:</span>
+                <span class="chip" onclick="quickSearch('java')">java</span>
+                <span class="chip" onclick="quickSearch('الذكاء الاصطناعي')">الذكاء الاصطناعي</span>
+                <span class="chip" onclick="quickSearch('Quantum Computing')">Quantum Computing</span>
+            </div>
+        </div>
+
+        <div id="results-area"></div>
+    </div>
+
+    <!-- Right Column: Live Stack Memory Inspector -->
+    <aside class="inspector-card">
+        <div class="inspector-header">
+            <h4>History Inspector</h4>
+            <span class="ds-badge">2 Stacks</span>
+        </div>
+
+        <div class="stack-section">
+            <div class="stack-head"><span>ACTIVE QUERY</span><span>Pointer</span></div>
+            <div class="stack-well" id="currentBox"><div class="stack-empty">null</div></div>
+        </div>
+
+        <div class="stack-section">
+            <div class="stack-head"><span>BACK STACK</span><span id="backCount">0</span></div>
+            <div class="stack-well" id="backStackView"><div class="stack-empty">Empty</div></div>
+        </div>
+
+        <div class="stack-section" style="margin-bottom:0;">
+            <div class="stack-head"><span>FORWARD STACK</span><span id="fwdCount">0</span></div>
+            <div class="stack-well" id="fwdStackView"><div class="stack-empty">Empty</div></div>
+        </div>
+    </aside>
+</div>
+
+<!-- Modal: Add Document -->
+<div class="modal" id="addModal">
+    <div class="modal-box">
+        <h3>Index New Document</h3>
+        <input type="text" id="docTitle" placeholder="Document Title">
+        <textarea id="docContent" rows="4" placeholder="Write or paste document content..."></textarea>
+        <div style="display:flex; justify-content:flex-end; gap:8px;">
+            <button class="btn-step" onclick="closeModal()">Cancel</button>
+            <button class="btn-go" onclick="submitDoc()">Save & Index</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    let visualBack = [];
+    let visualFwd = [];
+    let visualCurr = null;
+
+    const searchInput = document.getElementById('searchInput');
+
+    // الرجوع للصفحة الرئيسية عند الضغط على الشعار
+    function goHome() {
+        document.getElementById('mainContainer').classList.add('centered');
+        document.getElementById('results-area').innerHTML = '';
+        searchInput.value = '';
+        searchInput.focus();
+    }
+
+    // حذف أي كلمة أو نص يتم تحديده بالماوس تلقائياً داخل شريط البحث
+    searchInput.addEventListener('mouseup', () => {
+        const start = searchInput.selectionStart;
+        const end = searchInput.selectionEnd;
+        if (start !== null && end !== null && end > start) {
+            const val = searchInput.value;
+            searchInput.value = val.slice(0, start) + val.slice(end);
+            searchInput.setSelectionRange(start, start);
+        }
+    });
+
+    // اختصار '/' للتركيز على شريط البحث
+    document.addEventListener('keydown', (e) => {
+        if (e.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') {
+            e.preventDefault();
+            searchInput.focus();
+        }
+    });
+
+    function quickSearch(term) {
+        searchInput.value = term;
+        doSearch();
+    }
+
+    async function doSearch() {
+        const q = searchInput.value.trim();
+        if (!q) return;
+        const useWeb = document.getElementById('webToggle').checked;
+        const t0 = performance.now();
+        const res = await fetch(`/api/search?q=${encodeURIComponent(q)}&web=${useWeb}`);
+        const data = await res.json();
+        const t1 = performance.now();
+
+        if (visualCurr && visualCurr.toLowerCase() !== q.toLowerCase()) {
+            visualBack.push(visualCurr);
+        }
+        visualCurr = data.query;
+        visualFwd = [];
+
+        renderData(data, (t1 - t0).toFixed(2));
+    }
+
+    async function doBack() {
+        const t0 = performance.now();
+        const res = await fetch('/api/back');
+        const data = await res.json();
+        const t1 = performance.now();
+
+        if (visualBack.length > 0) {
+            visualFwd.push(visualCurr);
+            visualCurr = visualBack.pop();
+        }
+        renderData(data, (t1 - t0).toFixed(2));
+    }
+
+    async function doForward() {
+        const t0 = performance.now();
+        const res = await fetch('/api/forward');
+        const data = await res.json();
+        const t1 = performance.now();
+
+        if (visualFwd.length > 0) {
+            visualBack.push(visualCurr);
+            visualCurr = visualFwd.pop();
+        }
+        renderData(data, (t1 - t0).toFixed(2));
+    }
+
+    function highlightText(text, query) {
+        if (!query) return text;
+        const words = query.split(/\s+/).filter(Boolean);
+        let highlighted = text;
+        words.forEach(w => {
+            const regex = new RegExp(`(${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'gi');
+            highlighted = highlighted.replace(regex, '<mark>$1</mark>');
+        });
+        return highlighted;
+    }
+
+    function renderData(data, timeMs) {
+        document.getElementById('mainContainer').classList.remove('centered');
+        if (data.query !== null) {
+            searchInput.value = data.query;
+        }
+        document.getElementById('backBtn').disabled = !data.canBack;
+        document.getElementById('forwardBtn').disabled = !data.canForward;
+
+        updateStackVisualizer();
+
+        const area = document.getElementById('results-area');
+        if (!data.results || data.results.length === 0) {
+            area.innerHTML = `
+                <div class="results-header"><span>0 matches (${timeMs} ms)</span><span>Min-Heap: Empty</span></div>
+                <div class="result-card"><p class="doc-snippet">No documents matched "<b>${data.query || ''}</b>".</p></div>`;
+            return;
+        }
+
+        let html = `
+            <div class="results-header">
+                <span>Showing top ${data.results.length} results (${timeMs} ms)</span>
+                <span>Sorted by PriorityQueue</span>
+            </div>`;
+
+        data.results.forEach((r, idx) => {
+            const hasLink = r.url && r.url !== '#';
+            const titleHtml = hasLink
+                ? `<a href="${r.url}" target="_blank">${highlightText(r.title, data.query)} ↗</a>`
+                : highlightText(r.title, data.query);
+            const urlHtml = hasLink
+                ? `<div class="doc-url">${r.url}</div>`
+                : '';
+
+            html += `
+                <div class="result-card">
+                    <div class="card-meta">
+                        <span class="rank-tag">#${idx + 1} • DOC_${r.docId}</span>
+                        <span class="score-tag">Score: ${r.score}</span>
+                    </div>
+                    ${urlHtml}
+                    <h3 class="doc-title">${titleHtml}</h3>
+                    <p class="doc-snippet">${highlightText(r.snippet, data.query)}</p>
+                </div>`;
+        });
+        area.innerHTML = html;
+    }
+
+    function updateStackVisualizer() {
+        document.getElementById('currentBox').innerHTML = visualCurr
+            ? `<div class="stack-node" style="border-left-color:var(--emerald)">"${visualCurr}"</div>`
+            : `<div class="stack-empty">null</div>`;
+
+        document.getElementById('backCount').innerText = visualBack.length;
+        document.getElementById('backStackView').innerHTML = visualBack.length
+            ? visualBack.map(q => `<div class="stack-node">"${q}"</div>`).join('')
+            : `<div class="stack-empty">Empty</div>`;
+
+        document.getElementById('fwdCount').innerText = visualFwd.length;
+        document.getElementById('fwdStackView').innerHTML = visualFwd.length
+            ? visualFwd.map(q => `<div class="stack-node" style="border-left-color:#8b5cf6">"${q}"</div>`).join('')
+            : `<div class="stack-empty">Empty</div>`;
+    }
+
+    function openModal() { document.getElementById('addModal').style.display = 'flex'; }
+    function closeModal() { document.getElementById('addModal').style.display = 'none'; }
+
+    async function submitDoc() {
+        const title = document.getElementById('docTitle').value.trim();
+        const content = document.getElementById('docContent').value.trim();
+        if (!title || !content) return;
+        await fetch(`/api/add?title=${encodeURIComponent(title)}&content=${encodeURIComponent(content)}`);
+        document.getElementById('docTitle').value = '';
+        document.getElementById('docContent').value = '';
+        closeModal();
+        quickSearch(title.split(' ')[0]);
+    }
+</script>
+</body>
+</html>
