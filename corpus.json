@@ -1,0 +1,1074 @@
+﻿[
+    {
+        "title":  "Algorithms Guide",
+        "url":  "#",
+        "content":  {
+                        "value":  "Sorting and searching algorithms optimize time complexity and memory space.",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Algorithms_Guide.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Algorithms_Guide.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "Data structure",
+        "url":  "#",
+        "content":  {
+                        "value":  "this data. Data \u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Data_structure.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Data_structure.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "Data Structures",
+        "url":  "#",
+        "content":  {
+                        "value":  "Hash tables, stacks, queues, linked lists, and heaps are fundamental data structures.",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Data_Structures.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Data_Structures.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "Data structure alignment",
+        "url":  "#",
+        "content":  {
+                        "value":  "\u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Data_structure_alignment.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Data_structure_alignment.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "File Streams",
+        "url":  "#",
+        "content":  {
+                        "value":  "Java NIO Files API reads and writes text documents efficiently at startup and shutdown.",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\File_Streams.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "File_Streams.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "Hattendorff s theorem",
+        "url":  "#",
+        "content":  {
+                        "value":  "Hattendorff\u0026#039;s Theorem Var[\u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Hattendorff_s_theorem.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Hattendorff_s_theorem.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "Java",
+        "url":  "https://en.wikipedia.org/wiki/Java",
+        "content":  "\u003cspan class=\\"
+    },
+    {
+        "title":  "JavaScript",
+        "url":  "https://en.wikipedia.org/wiki/JavaScript",
+        "content":  "\u003cspan class=\\"
+    },
+    {
+        "title":  "Java Basics",
+        "url":  "#",
+        "content":  {
+                        "value":  "Java is an object oriented programming language. Java is fast, secure, and reliable.",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Java_Basics.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Java_Basics.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "Java version history",
+        "url":  "https://en.wikipedia.org/wiki/Java_version_history",
+        "content":  "Since J2SE 1.4, the evolution of the \u003cspan class=\\"
+    },
+    {
+        "title":  "Java  programming language ",
+        "url":  "https://en.wikipedia.org/wiki/Java_%28programming_language%29",
+        "content":  "(WORA), meaning that compiled \u003cspan class=\\"
+    },
+    {
+        "title":  "Jetronic",
+        "url":  "#",
+        "content":  {
+                        "value":  "variant of Intel\u0026#039;s 8051/MCS-51 architecture) and 32 \u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Jetronic.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Jetronic.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "Luteinizing hormone",
+        "url":  "#",
+        "content":  {
+                        "value":  "production of \u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Luteinizing_hormone.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Luteinizing_hormone.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "Persistent data structure",
+        "url":  "#",
+        "content":  {
+                        "value":  "when it is modified. Such \u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Persistent_data_structure.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Persistent_data_structure.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "Quantum computing",
+        "url":  "#",
+        "content":  {
+                        "value":  "development List of \u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Quantum_computing.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Quantum_computing.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "Sun Microsystems",
+        "url":  "https://en.wikipedia.org/wiki/Sun_Microsystems",
+        "content":  "applications. Technologies that Sun created include the \u003cspan class=\\"
+    },
+    {
+        "title":  "Superconducting quantum computing",
+        "url":  "#",
+        "content":  {
+                        "value":  "\u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Superconducting_quantum_computing.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Superconducting_quantum_computing.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "Timeline of quantum computing and communication",
+        "url":  "#",
+        "content":  {
+                        "value":  "timeline of \u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Timeline_of_quantum_computing_and_communication.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Timeline_of_quantum_computing_and_communication.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "Weka",
+        "url":  "#",
+        "content":  {
+                        "value":  "The \u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Weka.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Weka.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "Weka Search Engine",
+        "url":  "#",
+        "content":  {
+                        "value":  "Weka uses an inverted index for O(1) keyword lookup and a min-heap for top-5 ranking.",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Weka_Search_Engine.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Weka_Search_Engine.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "Weka  disambiguation ",
+        "url":  "#",
+        "content":  {
+                        "value":  "Look up \u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Weka__disambiguation_.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Weka__disambiguation_.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "Weka  software ",
+        "url":  "#",
+        "content":  {
+                        "value":  "Waikato Environment for Knowledge Analysis (\u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\Weka__software_.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "Weka__software_.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "أحمد مازن الشقيري",
+        "url":  "#",
+        "content":  {
+                        "value":  "أحمد \u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\أحمد_مازن_الشقيري.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "أحمد_مازن_الشقيري.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "أيه  آي  الذكاء الاصطناعي  فلم ",
+        "url":  "https://ar.wikipedia.org/wiki/%D8%A3%D9%8A%D9%87._%D8%A2%D9%8A._%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A_%28%D9%81%D9%84%D9%85%29",
+        "content":  "آي: \u003cspan class=\\"
+    },
+    {
+        "title":  "إكرام العاصي",
+        "url":  "#",
+        "content":  {
+                        "value":  " نوال الزغبي: ويلي يا هوا (2002). ياما قالوا (2006). شمس الكويتية: أهلا \u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\إكرام_العاصي.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "إكرام_العاصي.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "الجمعية الصحراوية لضحايا الانتهاكات الجسيمة لحقوق الإنسان",
+        "url":  "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9_%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D9%88%D9%8A%D8%A9_%D9%84%D8%B6%D8%AD%D8%A7%D9%8A%D8%A7_%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D8%A7%D8%AA_%D8%A7%D9%84%D8%AC%D8%B3%D9%8A%D9%85%D8%A9_%D9%84%D8%AD%D9%82%D9%88%D9%82_%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86",
+        "content":  "الرسمي تقرير أحداث اقتحام وتفكيك مخيم النازحين الصحراويين بأكديم \u003cspan class=\\"
+    },
+    {
+        "title":  "الجيلاني  مصر ",
+        "url":  "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AC%D9%8A%D9%84%D8%A7%D9%86%D9%8A_%28%D9%85%D8%B5%D8%B1%29",
+        "content":  "قرية الجيلاني هي إحدى القرى التابعة لمركز ابشواى في محافظة الفيوم في \u003cspan class=\\"
+    },
+    {
+        "title":  "الحسن بن محمد",
+        "url":  "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D8%AD%D8%B3%D9%86_%D8%A8%D9%86_%D9%85%D8%AD%D9%85%D8%AF",
+        "content":  "المغربية هيئة الإنصاف والمصالحة الحالة السياسية للصحراء الغربية مخيم أكديم \u003cspan class=\\"
+    },
+    {
+        "title":  "النادي الأهلي  مصر ",
+        "url":  "https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%86%D8%A7%D8%AF%D9%8A_%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A_%28%D9%85%D8%B5%D8%B1%29",
+        "content":  "رياضي \u003cspan class=\\"
+    },
+    {
+        "title":  "تاريخ الذكاء الاصطناعي",
+        "url":  "https://ar.wikipedia.org/wiki/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE_%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+        "content":  "بدأ تاريخ \u003cspan class=\\"
+    },
+    {
+        "title":  "جنس ناعم  فلم ",
+        "url":  "https://ar.wikipedia.org/wiki/%D8%AC%D9%86%D8%B3_%D9%86%D8%A7%D8%B9%D9%85_%28%D9%81%D9%84%D9%85%29",
+        "content":  "فيلم \u003cspan class=\\"
+    },
+    {
+        "title":  "حدوتة",
+        "url":  "#",
+        "content":  {
+                        "value":  "الكوميديا والدراما الاجتماعية والتشويق، صدر في نوفمبر 2026. الفيلم من إخراج \u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\حدوتة.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "حدوتة.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "حنظلة بن صفوان  نبي ",
+        "url":  "#",
+        "content":  {
+                        "value":  "موضع أكثر منها بدمشق، فبعث الله نبيه هود بن عبد الله بن رباح بن خالد بن \u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\حنظلة_بن_صفوان__نبي_.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "حنظلة_بن_صفوان__نبي_.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "خلود",
+        "url":  "#",
+        "content":  {
+                        "value":  "\u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\خلود.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "خلود.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "خلود  ممثلة ",
+        "url":  "#",
+        "content":  {
+                        "value":  "\u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\خلود__ممثلة_.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "خلود__ممثلة_.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "ذكاء",
+        "url":  "https://ar.wikipedia.org/wiki/%D8%B0%D9%83%D8%A7%D8%A1",
+        "content":  "من اختبارات قياس مستوى \u003cspan class=\\"
+    },
+    {
+        "title":  "ذكاء اصطناعي",
+        "url":  "https://ar.wikipedia.org/wiki/%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+        "content":  "\u003cspan class=\\"
+    },
+    {
+        "title":  "ذكاء اصطناعي توليدي",
+        "url":  "https://ar.wikipedia.org/wiki/%D8%B0%D9%83%D8%A7%D8%A1_%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A_%D8%AA%D9%88%D9%84%D9%8A%D8%AF%D9%8A",
+        "content":  "\u003cspan class=\\"
+    },
+    {
+        "title":  "سفارة هولندا في السعودية",
+        "url":  "https://ar.wikipedia.org/wiki/%D8%B3%D9%81%D8%A7%D8%B1%D8%A9_%D9%87%D9%88%D9%84%D9%86%D8%AF%D8%A7_%D9%81%D9%8A_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
+        "content":  "سفارة \u003cspan class=\\"
+    },
+    {
+        "title":  "شمال-هولندا",
+        "url":  "https://ar.wikipedia.org/wiki/%D8%B4%D9%85%D8%A7%D9%84-%D9%87%D9%88%D9%84%D9%86%D8%AF%D8%A7",
+        "content":  "تأسست مقاطعة شمال \u003cspan class=\\"
+    },
+    {
+        "title":  "قائمة البراكين في هولندا",
+        "url":  "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D9%83%D9%8A%D9%86_%D9%81%D9%8A_%D9%87%D9%88%D9%84%D9%86%D8%AF%D8%A7",
+        "content":  "هذه قائمة بالبراكين النشطة والمنقرضة في \u003cspan class=\\"
+    },
+    {
+        "title":  "مازن  شخصية كرتونية ",
+        "url":  "#",
+        "content":  {
+                        "value":  "\u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\مازن__شخصية_كرتونية_.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "مازن__شخصية_كرتونية_.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "مخيم أكديم إزيك الاحتجاجي",
+        "url":  "#",
+        "content":  {
+                        "value":  "مخيم أكديم \u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\مخيم_أكديم_إزيك_الاحتجاجي.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "مخيم_أكديم_إزيك_الاحتجاجي.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "مصر",
+        "url":  "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1",
+        "content":  "\u003cspan class=\\"
+    },
+    {
+        "title":  "مصر القديمة",
+        "url":  "https://ar.wikipedia.org/wiki/%D9%85%D8%B5%D8%B1_%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9",
+        "content":  "\u003cspan class=\\"
+    },
+    {
+        "title":  "مملكة هولندا",
+        "url":  "https://ar.wikipedia.org/wiki/%D9%85%D9%85%D9%84%D9%83%D8%A9_%D9%87%D9%88%D9%84%D9%86%D8%AF%D8%A7",
+        "content":  "der Nederlanden) والتي تعرف باسم \u003cspan class=\\"
+    },
+    {
+        "title":  "ميال  ألبوم ",
+        "url":  "https://ar.wikipedia.org/wiki/%D9%85%D9%8A%D8%A7%D9%84_%28%D8%A3%D9%84%D8%A8%D9%88%D9%85%29",
+        "content":  "الجودة، الإنتاج، والإخراج، مما مهد الطريق لنجاحاته اللاحقة وصولاً إلى العالمية. ميال \u003cspan class=\\"
+    },
+    {
+        "title":  "ناصر بن عبد العزيز آل سعود",
+        "url":  "#",
+        "content":  {
+                        "value":  "الأميرة آية)، الأمير تركي (وله من البنات الأميرة موضي، والأميرة \u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\ناصر_بن_عبد_العزيز_آل_سعود.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "ناصر_بن_عبد_العزيز_آل_سعود.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "هولندا",
+        "url":  "https://ar.wikipedia.org/wiki/%D9%87%D9%88%D9%84%D9%86%D8%AF%D8%A7",
+        "content":  "\u003cspan class=\\"
+    },
+    {
+        "title":  "ولاء",
+        "url":  "#",
+        "content":  {
+                        "value":  "\u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\ولاء.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "ولاء.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "ولاء سعادة",
+        "url":  "#",
+        "content":  {
+                        "value":  "\u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\ولاء_سعادة.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "ولاء_سعادة.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    },
+    {
+        "title":  "ولاء عزام",
+        "url":  "#",
+        "content":  {
+                        "value":  "أعلام بوابة المرأة بوابة سوريا \u003cspan class=\\",
+                        "PSPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents\\ولاء_عزام.txt",
+                        "PSParentPath":  "C:\\Users\\super magic\\Desktop\\ds project (2)\\ds project\\documents",
+                        "PSChildName":  "ولاء_عزام.txt",
+                        "PSDrive":  {
+                                        "CurrentLocation":  "Users\\super magic\\Desktop\\ds project (2)",
+                                        "Name":  "C",
+                                        "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
+                                        "Root":  "C:\\",
+                                        "Description":  "",
+                                        "MaximumSize":  null,
+                                        "Credential":  "System.Management.Automation.PSCredential",
+                                        "DisplayRoot":  null
+                                    },
+                        "PSProvider":  {
+                                           "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
+                                           "HelpFile":  "System.Management.Automation.dll-Help.xml",
+                                           "Name":  "FileSystem",
+                                           "PSSnapIn":  "Microsoft.PowerShell.Core",
+                                           "ModuleName":  "Microsoft.PowerShell.Core",
+                                           "Module":  null,
+                                           "Description":  "",
+                                           "Capabilities":  52,
+                                           "Home":  "C:\\Users\\super magic",
+                                           "Drives":  "C D"
+                                       },
+                        "ReadCount":  1
+                    }
+    }
+]
